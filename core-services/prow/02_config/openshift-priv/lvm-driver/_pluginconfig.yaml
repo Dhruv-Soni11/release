@@ -1,5 +1,4 @@
 approve:
-- commandHelpLink: ""
-  repos:
+- repos:
   - openshift-priv/lvm-driver
   require_self_approval: false

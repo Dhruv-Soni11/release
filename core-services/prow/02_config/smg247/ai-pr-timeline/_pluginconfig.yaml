@@ -1,6 +1,5 @@
 approve:
-- commandHelpLink: ""
-  repos:
+- repos:
   - smg247/ai-pr-timeline
   require_self_approval: false
 external_plugins:

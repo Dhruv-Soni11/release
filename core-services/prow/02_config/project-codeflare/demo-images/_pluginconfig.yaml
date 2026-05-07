@@ -1,6 +1,5 @@
 approve:
-- commandHelpLink: ""
-  repos:
+- repos:
   - project-codeflare/demo-images
   require_self_approval: false
 external_plugins:
@@ -66,5 +65,7 @@ plugins:
     - yuks
     - approve
 triggers:
-- repos:
+- org_invite:
+    prominent: {}
+  repos:
   - project-codeflare/demo-images
