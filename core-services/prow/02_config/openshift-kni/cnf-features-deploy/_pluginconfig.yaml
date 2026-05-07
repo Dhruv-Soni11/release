@@ -55,7 +55,9 @@ plugins:
     - yuks
     - approve
 triggers:
-- repos:
+- org_invite:
+    prominent: {}
+  repos:
   - openshift-kni/cnf-features-deploy
   trusted_apps:
   - red-hat-konflux
